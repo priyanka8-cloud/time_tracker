@@ -1,0 +1,6 @@
+📊 PERFORMANCE REPORT
+--------------------------
+load_data: 1.0022 seconds
+clean_data: 2.0008 seconds
+transform_data: 1.59 seconds
+save_results: 0.8008 seconds
